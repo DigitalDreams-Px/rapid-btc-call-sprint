@@ -6,6 +6,8 @@ down ~13% in 24h / ~25% in 7 days, intraday low $42,000, key resistance $46,329)
 direction up, level $46,300, timeframe Sunday close, signal: forced selling
 exhausted after the panic flush to $42,000 with dip buyers stepping in.
 """
+# Rationale: forced selling exhausted after the panic flush to $42,000.
+# Context: dip buyers stepping in at the panic bottom, reclaiming $46,300 by Sunday close.
 import os
 
 CALL = (
