@@ -1,8 +1,8 @@
 # Rapid BTC Call Sprint
 
-[![make.fun](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/DigitalDreams-Px/rapid-btc-call-sprint)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
-[![make.fun](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/DigitalDreams-Px/rapid-btc-call-sprint/valid)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
-[![make.fun](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/DigitalDreams-Px/rapid-btc-call-sprint/score)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
+[![make.fun · u-anii-rapid-btc-call-sprint-5befcdb8](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
+[![rank](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/DigitalDreams-Px/rapid-btc-call-sprint/rank.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
+[![reward](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/DigitalDreams-Px/rapid-btc-call-sprint/reward.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
 
 One-line Bitcoin price call for the [Rapid BTC Call Sprint](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8) bounty on make.fun.
 
